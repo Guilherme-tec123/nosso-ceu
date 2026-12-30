@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>Nosso Céu ✨</title>
+
+    <meta name="theme-color" content="#030712">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- ==========================================
+     CÉU
+=========================================== -->
+
+<canvas id="sky"></canvas>
+
+<div id="overlay"></div>
+
+<!-- ==========================================
+     INTRODUÇÃO
+=========================================== -->
+
+<section id="intro">
+
+    <h1 id="introTitle">
+
+        Nosso Céu
+
+    </h1>
+
+    <p id="introText">
+
+        Eu queria te mostrar um lugar especial.
+
+    </p>
+
+</section>
+
+<!-- ==========================================
+     MENSAGEM INICIAL
+=========================================== -->
+
+<div id="welcome">
+
+    <div id="messageBox">
+
+        <p id="messageText">
+
+        </p>
+
+    </div>
+
+</div>
+
+<!-- ==========================================
+     MODAL DAS HISTÓRIAS
+=========================================== -->
+
+<div id="storyModal">
+
+    <div class="modal">
+
+        <button id="closeModal">
+
+            ✕
+
+        </button>
+
+        <h2 id="storyTitle">
+
+        </h2>
+
+        <span id="storyDate">
+
+        </span>
+
+        <img
+            id="storyImage"
+            src=""
+            alt="Lembrança">
+
+        <p id="storyDescription">
+
+        </p>
+
+    </div>
+
+</div>
+
+<!-- ==========================================
+     CONTADOR
+=========================================== -->
+
+<div id="storyCounter">
+
+    <span id="visitedStars">
+
+        0
+
+    </span>
+
+    /
+
+    <span id="totalStars">
+
+        0
+
+    </span>
+
+</div>
+
+<!-- ==========================================
+     DICA
+=========================================== -->
+
+<div id="hint">
+
+    Toque nas estrelas ✨
+
+</div>
+
+<!-- ==========================================
+     TELA FINAL
+=========================================== -->
+
+<section id="endingScreen">
+
+    <div class="endingContent">
+
+        <h2>
+
+            ❤️
+
+        </h2>
+
+        <h3>
+
+            Nossa história ainda não acabou...
+
+        </h3>
+
+        <p>
+
+            Ainda existem infinitas estrelas esperando
+            para nascer neste céu.
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ==========================================
+     LOADER
+=========================================== -->
+
+<div id="loader">
+
+    <div class="loaderStar">
+
+        ✦
+
+    </div>
+
+</div>
+
+<!-- ==========================================
+     ÁUDIO
+=========================================== -->
+
+<!-- EXPERIÊNCIA MUSICAL -->
+<section id="musicExperience">
+
+    <div class="music-player">
+
+        <button id="closeMusicPlayer">✕</button>
+
+        <h2>Essa bendita música! </h2>
+
+        <p class="music-subtitle">
+            Uma música que sempre vai me lembrar você.
+        </p>
+
+        <div class="vinyl-container">
+
+            <div class="vinyl-record" id="vinylRecord">
+
+                <div class="vinyl-label">
+                    <img
+                        src="imagem/nocaute.jpg"
+                        alt="Capa de Nocaute"
+                    >
+                </div>
+
+            </div>
+
+        </div>
+
+        <h3>Nocaute</h3>
+        <p class="music-artist">Jorge & Mateus</p>
+
+        <button id="musicPlayButton">▶ Tocar música</button>
+
+    </div>
+
+</section>
+
+<audio id="backgroundMusic">
+
+</audio>
+
+<!-- ==========================================
+     JAVASCRIPT
+=========================================== -->
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
